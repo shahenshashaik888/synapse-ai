@@ -1,187 +1,166 @@
-# 🧠 SYNAPSE AI
-
-### *AI Career Intelligence Operating System*
-
 <div align="center">
 
-<img src="https://via.placeholder.com/1200x350/0B0F19/00E5FF?text=SYNAPSE+AI+Career+Intelligence+Operating+System" alt="Synapse Banner"/>
+# 🧠 SYNAPSE AI
 
-### **An AI-powered Career Intelligence Platform built with FastAPI, React, Ollama & Modern Cloud Architecture**
+### **AI Career Intelligence Operating System**
 
-[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge\&logo=python\&logoColor=white)]()
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)]()
-[![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)]()
-[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)]()
-[![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge\&logo=tailwind-css\&logoColor=white)]()
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)]()
-[![MIT License](https://img.shields.io/badge/License-MIT-success?style=for-the-badge)]()
+*Intelligent Resume Analysis • Semantic Job Matching • AI Interview Preparation • Career Analytics*
 
 ---
 
-### 🚀 *From Resume Analysis to Interview Intelligence — Everything in One AI Platform.*
+![GitHub stars](https://img.shields.io/github/stars/shahenshashaik888/synapse-ai?style=for-the-badge)
+![GitHub forks](https://img.shields.io/github/forks/shahenshashaik888/synapse-ai?style=for-the-badge)
+![GitHub issues](https://img.shields.io/github/issues/shahenshashaik888/synapse-ai?style=for-the-badge)
+![MIT License](https://img.shields.io/badge/License-MIT-success?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
+![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
+
+### **An AI-powered platform that transforms resumes into career intelligence.**
+
+**SYNAPSE AI** is a modern full-stack AI application that combines Resume Analysis, ATS Scoring, Semantic Job Matching, AI Interview Preparation, Career Analytics, and Local Large Language Models into a single intelligent platform.
+
+Built with **FastAPI**, **React**, **Ollama**, **SQLite**, and deployed using **Render** & **Vercel**, SYNAPSE demonstrates scalable software architecture and production-ready engineering practices.
+
+---
+
+### 🚀 Live Architecture
+
+```text
+React + Vite
+      │
+      ▼
+FastAPI REST API
+      │
+      ▼
+Business Services
+      │
+ ┌────┼───────────────┐
+ │    │               │
+Resume Job Match Interview
+ │    │               │
+ └────┼───────────────┘
+      │
+Analytics Engine
+      │
+      ▼
+Ollama AI Models
+      │
+      ▼
+SQLite Database
+```
 
 </div>
 
 ---
 
-# 📖 Overview
+# 📌 Why SYNAPSE?
 
-**SYNAPSE AI** is a modern **AI Career Intelligence Operating System** designed to help students and professionals prepare for the job market using Artificial Intelligence.
+Most resume checkers only generate a score.
 
-Unlike traditional ATS tools, SYNAPSE combines multiple AI-driven modules into a single platform that analyzes resumes, matches jobs intelligently, generates interview questions, tracks career growth, and provides actionable insights through an elegant dashboard.
+**SYNAPSE goes far beyond that.**
 
-Built using **FastAPI**, **React**, **Ollama**, and **SQLite**, the platform follows enterprise-grade software architecture while remaining lightweight, scalable, and deployment-ready.
+It creates a complete AI-driven career intelligence ecosystem capable of understanding resumes, comparing them with job descriptions, identifying skill gaps, generating personalized interview questions, monitoring career growth, and providing actionable insights—all through one intuitive interface.
+
+Whether you're a student preparing for internships or a professional targeting your next opportunity, SYNAPSE acts as your personal AI career assistant.
 
 ---
 
-# ✨ Features
+# ✨ Key Features
 
-## 📄 AI Resume Analyzer
+## 📄 Resume Intelligence
 
 * ATS Resume Analysis
-* Resume Parsing
-* Resume Score Prediction
+* PDF Resume Parsing
+* Resume Scoring
 * Skill Extraction
 * Missing Skill Detection
-* Resume Improvement Suggestions
-* AI Feedback
-* Resume Optimization
+* AI Resume Feedback
+* Resume Optimization Suggestions
 
----
-
-## 🎯 Intelligent Job Matching
+## 🎯 AI Job Matching
 
 * Semantic Resume Matching
 * Job Description Analysis
 * Compatibility Score
-* Skill Gap Detection
-* AI Recommendations
-* Candidate Ranking
+* Skill Gap Identification
+* AI Career Recommendations
 
----
+## 🎤 Interview Intelligence
 
-## 🎤 AI Interview Assistant
-
-* HR Interview Questions
-* Technical Interview Questions
 * Personalized Mock Interviews
-* AI Performance Evaluation
-* Confidence Analysis
-* Interview Readiness Score
-
----
+* HR Question Generator
+* Technical Question Generator
+* AI Feedback Engine
+* Interview Readiness Assessment
 
 ## 📊 Analytics Dashboard
 
-* Resume Progress Tracking
-* Historical Performance
-* Career Growth Timeline
+* Resume Performance History
+* Career Readiness Tracking
 * Interactive Charts
+* Growth Analytics
 * AI Insights
-* Performance Reports
 
----
+## 🤖 AI Engine
 
-## 🤖 AI Intelligence Engine
-
-Powered locally using **Ollama**
-
-Supported Models
+Powered locally using **Ollama** with support for:
 
 * Llama 3
 * Mistral
-* Future Open Source Models
-
-Capabilities
-
-* Natural Language Processing
-* Resume Understanding
-* Career Guidance
-* Personalized Recommendations
-* Context-Aware AI Responses
+* Future Open-Source Models
 
 ---
 
-# 🛠️ Tech Stack
+# 🏗 Tech Stack
 
-| Layer           | Technologies                                          |
-| --------------- | ----------------------------------------------------- |
-| Frontend        | React 18, Vite, Tailwind CSS, Framer Motion, Recharts |
-| Backend         | FastAPI, Python, Uvicorn                              |
-| AI Engine       | Ollama, Llama 3, Mistral                              |
-| Database        | SQLite                                                |
-| File Processing | PyPDF                                                 |
-| Deployment      | Vercel, Render, Docker                                |
-| Version Control | Git & GitHub                                          |
-
----
-
-# 🏗️ System Architecture
-
-```text
-                    User
-                      │
-                      ▼
-        React + Vite + Tailwind Frontend
-                      │
-               REST API Requests
-                      │
-                      ▼
-             FastAPI Backend Server
-                      │
-      ┌───────────────┼────────────────┐
-      │               │                │
- Resume Engine   Job Matching     Interview AI
-      │               │                │
-      └───────────────┼────────────────┘
-                      │
-               Analytics Engine
-                      │
-                      ▼
-                Ollama AI Models
-                      │
-                      ▼
-                 SQLite Database
-```
+| Layer           | Technologies                                              |
+| --------------- | --------------------------------------------------------- |
+| Frontend        | React 18 • Vite • Tailwind CSS • Framer Motion • Recharts |
+| Backend         | FastAPI • Python • Uvicorn                                |
+| AI              | Ollama • Llama 3 • Mistral                                |
+| Database        | SQLite                                                    |
+| Deployment      | Render • Vercel • Docker                                  |
+| Version Control | Git & GitHub                                              |
 
 ---
 
 # 📂 Project Structure
 
 ```text
-synapse-ai/
+synapse-ai
 │
-├── backend/
-│   ├── api/
-│   ├── core/
-│   ├── repositories/
-│   ├── services/
-│   ├── models/
-│   ├── database/
+├── backend
+│   ├── api
+│   ├── core
+│   ├── repositories
+│   ├── services
+│   ├── database
+│   ├── models
 │   └── main.py
 │
-├── frontend/
-│   ├── public/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── pages/
-│   │   ├── hooks/
-│   │   ├── utils/
-│   │   ├── styles/
-│   │   └── assets/
+├── frontend
+│   ├── public
+│   ├── src
+│   │   ├── components
+│   │   ├── pages
+│   │   ├── hooks
+│   │   ├── styles
+│   │   ├── utils
+│   │   └── assets
 │
+├── docker-compose.yml
 ├── render.yaml
 ├── vercel.json
-├── docker-compose.yml
 ├── README.md
 └── LICENSE
 ```
 
 ---
 
-# 🚀 Getting Started
-
-## Clone Repository
+# 🚀 Local Installation
 
 ```bash
 git clone https://github.com/shahenshashaik888/synapse-ai.git
@@ -189,41 +168,22 @@ git clone https://github.com/shahenshashaik888/synapse-ai.git
 cd synapse-ai
 ```
 
----
-
-## Backend Setup
+### Backend
 
 ```bash
 cd backend
 
 python -m venv venv
-```
 
-### Windows
-
-```bash
+# Windows
 venv\Scripts\activate
-```
 
-### Linux/macOS
-
-```bash
-source venv/bin/activate
-```
-
-Install dependencies
-
-```bash
 pip install -r requirements.txt
-```
 
-Run the backend
-
-```bash
 uvicorn main:app --reload
 ```
 
-Backend runs on:
+Runs at:
 
 ```
 http://localhost:8000
@@ -231,7 +191,7 @@ http://localhost:8000
 
 ---
 
-## Frontend Setup
+### Frontend
 
 ```bash
 cd frontend
@@ -241,7 +201,7 @@ npm install
 npm run dev
 ```
 
-Frontend runs on:
+Runs at:
 
 ```
 http://localhost:5173
@@ -250,8 +210,6 @@ http://localhost:5173
 ---
 
 # 🐳 Docker
-
-Run the complete application
 
 ```bash
 docker-compose up --build
@@ -263,153 +221,86 @@ docker-compose up --build
 
 ## Frontend
 
-The frontend is deployed on **Vercel**.
+**Platform:** Vercel
 
-```text
-Framework : Vite
-Build Command : npm run build
-Output Directory : dist
-```
-
-Environment Variable
-
-```
-VITE_API_URL=https://your-render-backend.onrender.com
+```env
+VITE_API_URL=https://YOUR_RENDER_BACKEND_URL.onrender.com
 ```
 
 ---
 
 ## Backend
 
-The backend is deployed on **Render**.
-
-```text
-Environment : Python
+**Platform:** Render
 
 Start Command
 
+```bash
 uvicorn main:app --host 0.0.0.0 --port $PORT
 ```
 
-Required Environment Variables
-
-```
-OLLAMA_HOST=
-DATABASE_URL=
-SECRET_KEY=
-```
-
 ---
 
-# 📊 Core Modules
-
-| Module              | Description                 |
-| ------------------- | --------------------------- |
-| Resume Analyzer     | AI-powered ATS analysis     |
-| Job Matcher         | Semantic job matching       |
-| Interview Assistant | AI mock interview system    |
-| Analytics           | Career progress tracking    |
-| AI Engine           | Ollama-powered intelligence |
-| Authentication      | User management             |
-| Settings            | Platform configuration      |
-
----
-
-# 🔒 Production Features
+# 🔒 Production Highlights
 
 * Modular Architecture
 * Repository Pattern
-* Environment-based Configuration
-* Docker Support
+* Environment-Based Configuration
+* Dockerized Deployment
 * Lazy Loading
 * Structured Logging
-* Secure File Uploads
-* MIME Validation
-* Error Handling
-* Future PostgreSQL Migration
-* Scalable Service Layer
-* Clean API Architecture
+* Secure File Validation
+* RESTful API Design
+* AI Service Layer
+* Future PostgreSQL Ready
 
 ---
 
-# 📈 Future Roadmap
-
-### Version 2.0
+# 🗺 Roadmap
 
 * AI Career Coach
 * Resume Generator
 * GitHub Profile Analyzer
 * LinkedIn Optimization
-* Portfolio Evaluation
-* AI Learning Roadmaps
-
----
-
-### Version 3.0
-
+* Portfolio Review
 * Voice Interview Simulator
-* Multi-Agent AI System
 * Enterprise Dashboard
-* Team Analytics
 * AI Mentor
-* Career Prediction Engine
 
 ---
 
 # 🤝 Contributing
 
-Contributions are always welcome.
+Contributions are welcome.
 
-```bash
-Fork 🍴
-
-Create a Branch 🌿
-
-Commit Changes 💻
-
-Push 🚀
-
-Open a Pull Request 🎉
-```
+1. Fork the repository.
+2. Create your feature branch.
+3. Commit your changes.
+4. Push to your branch.
+5. Open a Pull Request.
 
 ---
 
 # 📜 License
 
-Licensed under the **MIT License**.
-
-See the **LICENSE** file for more information.
+This project is licensed under the **MIT License**.
 
 ---
 
-# 👨‍💻 Author
+# 👨‍💻 Developer
 
-## **Shahensha Shaik**
+### **Shahensha Shaik**
 
-**AI Developer • Full Stack Developer • Data Science Enthusiast**
+AI Developer • Full Stack Developer • Data Science Enthusiast
 
-GitHub
-
-**https://github.com/shahenshashaik888**
+GitHub: **https://github.com/shahenshashaik888**
 
 ---
 
 <div align="center">
 
-## ⭐ Support the Project
+### ⭐ Star this repository if you found it useful!
 
-If you found **SYNAPSE AI** useful,
-
-🌟 **Give this repository a Star**
-
-🍴 **Fork the repository**
-
-💡 **Contribute to make it even better**
-
----
-
-### *Building the Future of AI-Powered Career Intelligence.*
-
-**Made with ❤️ using FastAPI, React, Ollama & Modern AI Technologies**
+**Building the future of AI-powered career intelligence, one intelligent feature at a time.**
 
 </div>
