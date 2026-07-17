@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: synapse-backend
+    env: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.10.12"
+      - key: APP_NAME
+        value: SYNAPSE AI OS
+      - key: ENV
+        value: production
+      - key: ALLOWED_ORIGINS
+        value: "https://your-app.vercel.app"
+      - key: DB_URL
+        value: "sqlite:////opt/render/project/src/data/synapse.db"
+      - key: OPENAI_API_KEY
+        sync: false   # Set this manually in Render dashboard
+    disk:
+      name: synapse-data
+      mountPath: /opt/render/project/src/data
+      sizeGB: 1

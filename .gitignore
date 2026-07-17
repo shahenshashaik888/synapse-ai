@@ -1,0 +1,26 @@
+# Node
+node_modules/
+dist/
+.npm/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.env
+
+# MacOS
+.DS_Store
+
+# Data/DB
+backend/data/synapse.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+# Deployment
+.vercel/
